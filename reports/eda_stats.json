@@ -1,0 +1,577 @@
+{
+  "overview": {
+    "orders": 96470,
+    "late_orders": 6534,
+    "late_rate": 0.0677,
+    "mean_promised_days": 23.74,
+    "mean_actual_days": 12.56,
+    "median_promised_days": 23.23,
+    "median_actual_days": 10.22,
+    "mean_slack_days": 11.18,
+    "arrived_over_1_day_early_share": 0.9037,
+    "late_median_days": 7.0,
+    "late_mean_days": 10.62,
+    "late_over_7_days_share": 0.438,
+    "train_rows": 64320,
+    "train_late_rate": 0.0795,
+    "test_rows": 32150,
+    "test_late_rate": 0.0442
+  },
+  "monthly": {
+    "rows": [
+      {
+        "month": "2016-09",
+        "orders": 1,
+        "late_rate": 1.0
+      },
+      {
+        "month": "2016-10",
+        "orders": 265,
+        "late_rate": 0.0075
+      },
+      {
+        "month": "2016-12",
+        "orders": 1,
+        "late_rate": 0.0
+      },
+      {
+        "month": "2017-01",
+        "orders": 750,
+        "late_rate": 0.0293
+      },
+      {
+        "month": "2017-02",
+        "orders": 1653,
+        "late_rate": 0.0296
+      },
+      {
+        "month": "2017-03",
+        "orders": 2546,
+        "late_rate": 0.0456
+      },
+      {
+        "month": "2017-04",
+        "orders": 2303,
+        "late_rate": 0.0656
+      },
+      {
+        "month": "2017-05",
+        "orders": 3545,
+        "late_rate": 0.0299
+      },
+      {
+        "month": "2017-06",
+        "orders": 3135,
+        "late_rate": 0.0303
+      },
+      {
+        "month": "2017-07",
+        "orders": 3872,
+        "late_rate": 0.0279
+      },
+      {
+        "month": "2017-08",
+        "orders": 4193,
+        "late_rate": 0.0291
+      },
+      {
+        "month": "2017-09",
+        "orders": 4150,
+        "late_rate": 0.0439
+      },
+      {
+        "month": "2017-10",
+        "orders": 4478,
+        "late_rate": 0.0418
+      },
+      {
+        "month": "2017-11",
+        "orders": 7288,
+        "late_rate": 0.124
+      },
+      {
+        "month": "2017-12",
+        "orders": 5513,
+        "late_rate": 0.0746
+      },
+      {
+        "month": "2018-01",
+        "orders": 7069,
+        "late_rate": 0.057
+      },
+      {
+        "month": "2018-02",
+        "orders": 6555,
+        "late_rate": 0.1413
+      },
+      {
+        "month": "2018-03",
+        "orders": 7003,
+        "late_rate": 0.1896
+      },
+      {
+        "month": "2018-04",
+        "orders": 6798,
+        "late_rate": 0.045
+      },
+      {
+        "month": "2018-05",
+        "orders": 6749,
+        "late_rate": 0.0656
+      },
+      {
+        "month": "2018-06",
+        "orders": 6096,
+        "late_rate": 0.0116
+      },
+      {
+        "month": "2018-07",
+        "orders": 6156,
+        "late_rate": 0.0338
+      },
+      {
+        "month": "2018-08",
+        "orders": 6351,
+        "late_rate": 0.0619
+      }
+    ],
+    "worst_min_1000": {
+      "month": "2018-03",
+      "orders": 7003,
+      "late_rate": 0.1896
+    },
+    "best_month_min_1000": {
+      "month": "2018-06",
+      "orders": 6096,
+      "late_rate": 0.0116
+    }
+  },
+  "promised_bands": {
+    "<=7": {
+      "orders": 1260,
+      "late_rate": 0.169
+    },
+    "8-14": {
+      "orders": 10742,
+      "late_rate": 0.0495
+    },
+    "15-21": {
+      "orders": 23304,
+      "late_rate": 0.0742
+    },
+    "22-28": {
+      "orders": 34847,
+      "late_rate": 0.076
+    },
+    "29-35": {
+      "orders": 17739,
+      "late_rate": 0.0625
+    },
+    "36+": {
+      "orders": 8342,
+      "late_rate": 0.0355
+    }
+  },
+  "states_top15_by_volume": [
+    {
+      "state": "SP",
+      "orders": 40494,
+      "late_rate": 0.0449
+    },
+    {
+      "state": "RJ",
+      "orders": 12350,
+      "late_rate": 0.1211
+    },
+    {
+      "state": "MG",
+      "orders": 11354,
+      "late_rate": 0.0457
+    },
+    {
+      "state": "RS",
+      "orders": 5344,
+      "late_rate": 0.0608
+    },
+    {
+      "state": "PR",
+      "orders": 4923,
+      "late_rate": 0.0404
+    },
+    {
+      "state": "SC",
+      "orders": 3546,
+      "late_rate": 0.0821
+    },
+    {
+      "state": "BA",
+      "orders": 3256,
+      "late_rate": 0.1216
+    },
+    {
+      "state": "DF",
+      "orders": 2080,
+      "late_rate": 0.0567
+    },
+    {
+      "state": "ES",
+      "orders": 1995,
+      "late_rate": 0.1073
+    },
+    {
+      "state": "GO",
+      "orders": 1957,
+      "late_rate": 0.0654
+    },
+    {
+      "state": "PE",
+      "orders": 1593,
+      "late_rate": 0.096
+    },
+    {
+      "state": "CE",
+      "orders": 1279,
+      "late_rate": 0.1376
+    },
+    {
+      "state": "PA",
+      "orders": 946,
+      "late_rate": 0.1121
+    },
+    {
+      "state": "MT",
+      "orders": 886,
+      "late_rate": 0.0598
+    },
+    {
+      "state": "MA",
+      "orders": 717,
+      "late_rate": 0.1743
+    }
+  ],
+  "states_worst_min500": [
+    {
+      "state": "MA",
+      "orders": 717,
+      "late_rate": 0.1743
+    },
+    {
+      "state": "CE",
+      "orders": 1279,
+      "late_rate": 0.1376
+    },
+    {
+      "state": "BA",
+      "orders": 3256,
+      "late_rate": 0.1216
+    },
+    {
+      "state": "RJ",
+      "orders": 12350,
+      "late_rate": 0.1211
+    },
+    {
+      "state": "PA",
+      "orders": 946,
+      "late_rate": 0.1121
+    },
+    {
+      "state": "ES",
+      "orders": 1995,
+      "late_rate": 0.1073
+    },
+    {
+      "state": "PB",
+      "orders": 517,
+      "late_rate": 0.1044
+    },
+    {
+      "state": "MS",
+      "orders": 701,
+      "late_rate": 0.097
+    }
+  ],
+  "states_best_min500": [
+    {
+      "state": "PR",
+      "orders": 4923,
+      "late_rate": 0.0404
+    },
+    {
+      "state": "SP",
+      "orders": 40494,
+      "late_rate": 0.0449
+    },
+    {
+      "state": "MG",
+      "orders": 11354,
+      "late_rate": 0.0457
+    },
+    {
+      "state": "DF",
+      "orders": 2080,
+      "late_rate": 0.0567
+    },
+    {
+      "state": "MT",
+      "orders": 886,
+      "late_rate": 0.0598
+    }
+  ],
+  "distance_bands_km": {
+    "0-250": {
+      "orders": 27272,
+      "late_rate": 0.0459
+    },
+    "251-500": {
+      "orders": 27598,
+      "late_rate": 0.0652
+    },
+    "501-1k": {
+      "orders": 25746,
+      "late_rate": 0.071
+    },
+    "1k-1.5k": {
+      "orders": 6577,
+      "late_rate": 0.0886
+    },
+    "1.5k-2k": {
+      "orders": 3161,
+      "late_rate": 0.1098
+    },
+    "2k-3k": {
+      "orders": 5478,
+      "late_rate": 0.1208
+    },
+    "3k+": {
+      "orders": 135,
+      "late_rate": 0.1111
+    }
+  },
+  "categories_top12_by_volume": [
+    {
+      "category": "bed_bath_table",
+      "orders": 9183,
+      "late_rate": 0.0747
+    },
+    {
+      "category": "health_beauty",
+      "orders": 8615,
+      "late_rate": 0.0752
+    },
+    {
+      "category": "sports_leisure",
+      "orders": 7492,
+      "late_rate": 0.0659
+    },
+    {
+      "category": "computers_accessories",
+      "orders": 6511,
+      "late_rate": 0.064
+    },
+    {
+      "category": "furniture_decor",
+      "orders": 6190,
+      "late_rate": 0.0724
+    },
+    {
+      "category": "housewares",
+      "orders": 5682,
+      "late_rate": 0.0542
+    },
+    {
+      "category": "watches_gifts",
+      "orders": 5474,
+      "late_rate": 0.0742
+    },
+    {
+      "category": "telephony",
+      "orders": 4073,
+      "late_rate": 0.0714
+    },
+    {
+      "category": "auto",
+      "orders": 3795,
+      "late_rate": 0.0733
+    },
+    {
+      "category": "toys",
+      "orders": 3783,
+      "late_rate": 0.064
+    },
+    {
+      "category": "cool_stuff",
+      "orders": 3529,
+      "late_rate": 0.0589
+    },
+    {
+      "category": "garden_tools",
+      "orders": 3400,
+      "late_rate": 0.0662
+    }
+  ],
+  "dow": {
+    "Mon": {
+      "orders": 15701,
+      "late_rate": 0.0744
+    },
+    "Tue": {
+      "orders": 15502,
+      "late_rate": 0.0705
+    },
+    "Wed": {
+      "orders": 15074,
+      "late_rate": 0.0657
+    },
+    "Thu": {
+      "orders": 14322,
+      "late_rate": 0.063
+    },
+    "Fri": {
+      "orders": 13684,
+      "late_rate": 0.0702
+    },
+    "Sat": {
+      "orders": 10555,
+      "late_rate": 0.0659
+    },
+    "Sun": {
+      "orders": 11632,
+      "late_rate": 0.0622
+    }
+  },
+  "hour": {
+    "0": {
+      "orders": 2321,
+      "late_rate": 0.075
+    },
+    "1": {
+      "orders": 1133,
+      "late_rate": 0.075
+    },
+    "2": {
+      "orders": 496,
+      "late_rate": 0.0645
+    },
+    "3": {
+      "orders": 259,
+      "late_rate": 0.0541
+    },
+    "4": {
+      "orders": 203,
+      "late_rate": 0.0394
+    },
+    "5": {
+      "orders": 182,
+      "late_rate": 0.044
+    },
+    "6": {
+      "orders": 477,
+      "late_rate": 0.0566
+    },
+    "7": {
+      "orders": 1199,
+      "late_rate": 0.0659
+    },
+    "8": {
+      "orders": 2907,
+      "late_rate": 0.0605
+    },
+    "9": {
+      "orders": 4647,
+      "late_rate": 0.0613
+    },
+    "10": {
+      "orders": 5978,
+      "late_rate": 0.0631
+    },
+    "11": {
+      "orders": 6385,
+      "late_rate": 0.0658
+    },
+    "12": {
+      "orders": 5802,
+      "late_rate": 0.0712
+    },
+    "13": {
+      "orders": 6309,
+      "late_rate": 0.0667
+    },
+    "14": {
+      "orders": 6383,
+      "late_rate": 0.0686
+    },
+    "15": {
+      "orders": 6249,
+      "late_rate": 0.0667
+    },
+    "16": {
+      "orders": 6475,
+      "late_rate": 0.0659
+    },
+    "17": {
+      "orders": 5961,
+      "late_rate": 0.0643
+    },
+    "18": {
+      "orders": 5585,
+      "late_rate": 0.0673
+    },
+    "19": {
+      "orders": 5801,
+      "late_rate": 0.0719
+    },
+    "20": {
+      "orders": 6007,
+      "late_rate": 0.0706
+    },
+    "21": {
+      "orders": 6039,
+      "late_rate": 0.0725
+    },
+    "22": {
+      "orders": 5658,
+      "late_rate": 0.0707
+    },
+    "23": {
+      "orders": 4014,
+      "late_rate": 0.0735
+    }
+  },
+  "dow_weekend_late_rate": 0.064,
+  "dow_weekday_late_rate": 0.0688,
+  "stage_excludes_timing_anomalies": 1388,
+  "stages": {
+    "on_time": {
+      "orders_used": 88573,
+      "mean_promised_days": 23.83,
+      "mean_approval_days": 0.39,
+      "mean_handling_days": 2.65,
+      "mean_transit_days": 8.0,
+      "mean_actual_days": 11.05,
+      "share_handed_to_carrier_after_limit": 0.0776
+    },
+    "late": {
+      "orders_used": 6509,
+      "mean_promised_days": 22.64,
+      "mean_approval_days": 0.5,
+      "mean_handling_days": 5.57,
+      "mean_transit_days": 27.88,
+      "mean_actual_days": 33.95,
+      "share_handed_to_carrier_after_limit": 0.2787
+    },
+    "handover_late_groups": {
+      "handover_on_time_orders": 87758,
+      "handover_on_time_late_rate": 0.0538,
+      "handover_late_orders": 8711,
+      "handover_late_late_rate": 0.2082
+    }
+  },
+  "review": {
+    "on_time_mean": 4.29,
+    "late_mean": 2.27,
+    "on_time_one_star_share": 0.0658,
+    "late_one_star_share": 0.5369,
+    "orders_with_review": 95824
+  }
+}

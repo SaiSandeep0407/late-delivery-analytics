@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# App / local
+.freebuff/
+.env
+*.env
+
+# Raw and cleaned data (see README.md to download it again)
+data/*
+!data/.gitkeep

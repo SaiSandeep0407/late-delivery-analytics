@@ -1,0 +1,5 @@
+model,threshold,precision,recall,f1,roc_auc,pr_auc,best_f1_threshold,precision_at_best_f1,recall_at_best_f1,f1_at_best_f1
+"LightGBM base, scale_pos_weight=1",0.5,0.25,0.0014,0.0028,0.7123,0.1009,0.095,0.1142,0.3258,0.1691
+"LightGBM base, scale_pos_weight=2",0.5,0.1667,0.0035,0.0069,0.7097,0.1009,0.143,0.1076,0.3863,0.1683
+"LightGBM base, scale_pos_weight=4",0.5,0.2682,0.0676,0.1079,0.704,0.106,0.309,0.1219,0.2203,0.1569
+"LightGBM base, scale_pos_weight=8",0.5,0.1392,0.1457,0.1424,0.6888,0.1018,0.334,0.0973,0.3892,0.1557
